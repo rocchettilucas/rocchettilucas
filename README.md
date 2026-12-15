@@ -1,14 +1,15 @@
 <!--
   Profile README for github.com/rocchettilucas
   To publish: create a PUBLIC repo named exactly "rocchettilucas" and add this file as README.md.
-  Project logos load from lucasrocchetti.com/projects/*-192.png (GasMap from gasmap.ai);
+  Project logos are in assets/logos/*.svg (PNG wrapped in SVG so GitHub adds no grey placeholder box);
   stack icons from lucasrocchetti.com/icons/*.svg.
-  assets/tagline.svg is a readme-typing-svg export with the GasMap icon added; regenerate it to change the taglines.
+  assets/header.svg and assets/tagline.svg are readme-typing-svg exports, edited to add a blinking cursor
+  and the GasMap icon; regenerate them to change the text.
 -->
 
 <p align="center">
   <a href="https://www.lucasrocchetti.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2600&pause=900&color=7AA2F7&center=true&vCenter=true&repeat=false&width=520&height=60&lines=Hi%2C+I'm+Lucas+_" alt="Hi, I'm Lucas" />
+    <img src="assets/header.svg" alt="Hi, I'm Lucas" />
   </a>
   <br/>
   <a href="https://www.lucasrocchetti.com">
@@ -29,7 +30,7 @@
 <table align="center">
   <tr>
     <td width="50%" valign="top">
-      <a href="https://gasmap.ai/"><img src="https://www.gasmap.ai/apple-touch-icon.png" height="56" align="left" alt="GasMap logo" /></a>
+      <a href="https://gasmap.ai/"><img src="assets/logos/gasmap.svg" align="left" alt="GasMap logo" /></a>
       <b><a href="https://gasmap.ai/">GasMap</a></b><br/>
       <sub>Live gas prices and trends for 3,000+ stations across Ontario.</sub>
       <br clear="left"/><br/>
@@ -38,7 +39,7 @@
       <a href="https://gasmap.ai/"><img src="https://img.shields.io/badge/gasmap.ai-24283B?style=flat-square&logo=googlechrome&logoColor=A9B1D6" alt="Website" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/rocchettilucas/RocSpace"><img src="https://lucasrocchetti.com/projects/rocspace-192.png" height="56" align="left" alt="RocSpace logo" /></a>
+      <a href="https://github.com/rocchettilucas/RocSpace"><img src="assets/logos/rocspace.svg" align="left" alt="RocSpace logo" /></a>
       <b><a href="https://github.com/rocchettilucas/RocSpace">RocSpace</a></b><br/>
       <sub>Run AI coding agents and shells side by side on macOS.</sub>
       <br clear="left"/><br/>
@@ -47,14 +48,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://winlane.gg/"><img src="https://lucasrocchetti.com/projects/winlane-192.png" height="56" align="left" alt="WinLane.GG logo" /></a>
+      <a href="https://winlane.gg/"><img src="assets/logos/winlane.svg" align="left" alt="WinLane.GG logo" /></a>
       <b><a href="https://winlane.gg/">WinLane.GG</a></b><br/>
       <sub>League of Legends champion picks, ranked against the enemy team.</sub>
       <br clear="left"/><br/>
       <a href="https://winlane.gg/"><img src="https://img.shields.io/badge/winlane.gg-24283B?style=flat-square&logo=googlechrome&logoColor=A9B1D6" alt="Website" /></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://nhl-player-dashboard.vercel.app/"><img src="https://lucasrocchetti.com/projects/nhl-192.png" height="56" align="left" alt="NHL Player Dashboard logo" /></a>
+      <a href="https://nhl-player-dashboard.vercel.app/"><img src="assets/logos/nhl.svg" align="left" alt="NHL Player Dashboard logo" /></a>
       <b><a href="https://nhl-player-dashboard.vercel.app/">NHL Player Dashboard</a></b><br/>
       <sub>Live scores, career stats and player comparisons.</sub>
       <br clear="left"/><br/>
