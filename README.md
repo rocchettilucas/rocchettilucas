@@ -1,8 +1,8 @@
 <!--
   Profile README for github.com/rocchettilucas
-  To publish: create a PUBLIC repo named exactly "rocchettilucas" and add this file as README.md.
+  Shown on github.com/rocchettilucas because this repo is named after the account.
   Project logos are in assets/logos/*.svg (PNG wrapped in SVG so GitHub adds no grey placeholder box);
-  stack icons from lucasrocchetti.com/icons/*.svg.
+  stack icons from lucasrocchetti.com/icons/*.svg (Java from Devicon, pinned to v2.18.0).
   assets/header.svg and assets/tagline.svg are readme-typing-svg exports, edited to add a blinking cursor
   and the GasMap icon; regenerate them to change the text.
 -->
@@ -71,7 +71,7 @@
   <img src="https://lucasrocchetti.com/icons/typescript.svg" height="36" alt="TypeScript" title="TypeScript" />&nbsp;
   <img src="https://lucasrocchetti.com/icons/python.svg" height="36" alt="Python" title="Python" />&nbsp;
   <img src="https://lucasrocchetti.com/icons/javascript.svg" height="36" alt="JavaScript" title="JavaScript" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="Java" title="Java" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/java/java-original.svg" height="36" alt="Java" title="Java" />&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/E6EDF3" /><img src="https://lucasrocchetti.com/icons/rust.svg" height="36" alt="Rust" title="Rust" /></picture>&nbsp;
   <img src="https://lucasrocchetti.com/icons/csharp.svg" height="36" alt="C#" title="C#" />&nbsp;
   <img src="https://lucasrocchetti.com/icons/sql.svg" height="36" alt="SQL" title="SQL" />&nbsp;
