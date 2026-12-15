@@ -71,12 +71,13 @@
   <img src="https://lucasrocchetti.com/icons/typescript.svg" height="36" alt="TypeScript" title="TypeScript" />&nbsp;
   <img src="https://lucasrocchetti.com/icons/python.svg" height="36" alt="Python" title="Python" />&nbsp;
   <img src="https://lucasrocchetti.com/icons/javascript.svg" height="36" alt="JavaScript" title="JavaScript" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="Java" title="Java" />&nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/E6EDF3" /><img src="https://lucasrocchetti.com/icons/rust.svg" height="36" alt="Rust" title="Rust" /></picture>&nbsp;
-  <img src="https://lucasrocchetti.com/icons/sql.svg" height="36" alt="SQL" title="SQL" />&nbsp;
   <img src="https://lucasrocchetti.com/icons/csharp.svg" height="36" alt="C#" title="C#" />&nbsp;
-  <img src="https://lucasrocchetti.com/icons/react.svg" height="36" alt="React" title="React" />&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/expo/E6EDF3" /><img src="https://lucasrocchetti.com/icons/expo.svg" height="36" alt="Expo" title="Expo" /></picture>
+  <img src="https://lucasrocchetti.com/icons/sql.svg" height="36" alt="SQL" title="SQL" />&nbsp;
+  <img src="https://lucasrocchetti.com/icons/react.svg" height="36" alt="React" title="React" />
   <br/><br/>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/expo/E6EDF3" /><img src="https://lucasrocchetti.com/icons/expo.svg" height="36" alt="Expo" title="Expo" /></picture>&nbsp;
   <img src="https://lucasrocchetti.com/icons/nodejs.svg" height="36" alt="Node.js" title="Node.js" />&nbsp;
   <img src="https://lucasrocchetti.com/icons/fastapi.svg" height="36" alt="FastAPI" title="FastAPI" />&nbsp;
   <img src="https://lucasrocchetti.com/icons/tauri.svg" height="36" alt="Tauri" title="Tauri" />&nbsp;
